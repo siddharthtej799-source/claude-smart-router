@@ -8,6 +8,21 @@ Quality-first model routing for [Claude Code](https://code.claude.com/docs): thr
 >
 > This is a community project, not an Anthropic product.
 
+## Get it
+
+- **Basic (free):** this repository. Install with `install.ps1` (Windows) or `install.sh` (macOS/Linux, untested). You can also get it as a ready-to-use skill on Agensi (free, needs a free account): https://www.agensi.io/r/C8665935
+- **Pro ($9 one-time):** 7 specialist helpers (code reviewer, test writer, debugger, docs writer and more), cost-saver and max-quality modes, task presets, brief templates and a troubleshooting guide. New to Agensi? Sign up with https://www.agensi.io/r/C8665935 first, then open the [Pro page](https://agensi.io/skills/smart-router-pro-7-specialist-agents-and-cost-modes-for-claude-code).
+- **No account? Direct download of Basic:** https://drive.google.com/file/d/1r8S5KnfPCmzIV81TrmaUTkophnbawpgo/view?usp=drivesdk
+
+| | Basic | Pro |
+| --- | --- | --- |
+| Specialist helpers | 3 | 7 |
+| Modes (balanced, cost-saver, max-quality) | no | yes |
+| Task presets and brief templates | no | yes |
+| Price | free | $9 |
+
+_The Agensi links above are affiliate links. They cost you nothing extra and help support this project._
+
 ## Features
 
 - `quick-worker` (Haiku) for short, simple, low-risk tasks.
