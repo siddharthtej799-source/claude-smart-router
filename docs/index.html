@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Smart Router: pick the right Claude model for every task</title>
+<meta name="description" content="Free Basic and paid Pro skills that tell Claude Code when to use Haiku, Sonnet or Opus.">
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--muted:#9aa3b2;--accent:#7c9cff;--ok:#5ad19a}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+  h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px}
+  h2{font-size:22px;margin:48px 0 16px}
+  p{margin:0 0 12px;color:var(--muted)}
+  .lead{font-size:18px;color:var(--text)}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{margin:0 0 4px;font-size:20px}
+  .price{font-size:28px;font-weight:700;margin:6px 0 12px}
+  .price small{font-size:14px;font-weight:400;color:var(--muted)}
+  ul{padding-left:20px;margin:0 0 18px;color:var(--muted)}
+  li{margin:4px 0}
+  .btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none}
+  .btn.primary{background:var(--accent);color:#0b1020}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;background:#1f2a24;color:var(--ok);margin-bottom:8px}
+  .tag.pro{background:#222a45;color:var(--accent)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:500}
+  .note{font-size:14px;color:var(--muted);margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Use the right Claude model for every task</h1>
+  <p class="lead">Smart Router tells Claude Code when to use fast Haiku, everyday Sonnet or deep-thinking Opus, so simple jobs stay quick and hard jobs get real reasoning.</p>
+  <p>Made for people who use <strong>Claude Code</strong>. It does not switch models by itself: it gives Claude clear instructions and ready-made specialist helpers (subagents) to delegate to.</p>
+
+  <h2>Pick your version</h2>
+  <div class="grid">
+
+    <div class="card">
+      <span class="tag">FREE</span>
+      <h3>Basic</h3>
+      <div class="price">Free</div>
+      <ul>
+        <li>3 specialist helpers: Haiku, Sonnet, Opus</li>
+        <li>A <code>/smart-router</code> skill with simple rules</li>
+        <li>Quick examples and escalation tips</li>
+        <li>Open source, MIT license</li>
+      </ul>
+      <a class="btn primary" href="https://drive.google.com/file/d/1r8S5KnfPCmzIV81TrmaUTkophnbawpgo/view?usp=drivesdk">Download Basic (free)</a>
+      <p style="margin-top:12px;font-size:14px">Prefer Agensi? <a href="https://www.agensi.io/r/C8665935">Get Basic there for free</a> (needs a free account).</p>
+    </div>
+
+    <div class="card">
+      <span class="tag pro">PRO</span>
+      <h3>Pro</h3>
+      <div class="price">$9 <small>one-time (about ₹750)</small></div>
+      <ul>
+        <li>7 helpers: reviewer, test writer, debugger, docs writer and more</li>
+        <li>3 modes: balanced, cost-saver, max-quality</li>
+        <li>6 task presets, ready-made policies</li>
+        <li>Fill-in brief templates, cheat sheet, troubleshooting</li>
+      </ul>
+      <a class="btn primary" href="https://www.agensi.io/r/C8665935">Get Pro on Agensi</a>
+      <p style="margin-top:12px;font-size:14px">New to Agensi? Sign up first with this link (free), then open the <a href="https://agensi.io/skills/smart-router-pro-7-specialist-agents-and-cost-modes-for-claude-code">Pro page</a>.</p>
+    </div>
+
+  </div>
+
+  <h2>Basic vs Pro</h2>
+  <table>
+    <tr><th></th><th>Basic</th><th>Pro</th></tr>
+    <tr><td>Specialist helpers</td><td>3</td><td>7</td></tr>
+    <tr><td>Cost-saver and max-quality modes</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Task presets (web, data, security, writing, refactoring, research)</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Brief templates and cheat sheet</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Troubleshooting guide</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Price</td><td>Free</td><td>$9 one-time</td></tr>
+  </table>
+
+  <h2>How to install</h2>
+  <p>1. Download the file and unzip it. 2. Open Claude Code and ask Claude to set up the Smart Router from the folder; it will ask before copying anything into <code>~/.claude/agents/</code>. 3. Start a new session and try <code>/smart-router</code> with any task.</p>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Routing is guidance, not automatic switching. Claude decides whether to delegate.</li>
+    <li>Delegating can use more tokens than answering directly, so Pro includes a cost-saver mode.</li>
+    <li>Works in Claude Code (command line or the desktop app's Code tab), not plain chat.</li>
+    <li>This is a community project and is not made by Anthropic.</li>
+  </ul>
+
+  <p class="note">Basic is open source under the MIT license. Pro is sold through Agensi, which handles payment and refunds. Agensi links on this page are affiliate links; they cost you nothing extra.</p>
+</div>
+</body>
+</html>
